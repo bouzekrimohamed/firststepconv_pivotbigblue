@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>firststepconv_pivotbigblue</title><link rel="stylesheet" href="style.css"><script defer src="xlsx.full.min.js"></script><script defer src="converter.js"></script><script defer src="app.js"></script></head>
+<body><main>
+<section class="card import-card"><label id="drop" for="file" tabindex="0"><strong>Importer un fichier</strong><span>ou glissez-le ici</span><small>CSV · XLS · XLSX</small></label><input id="file" type="file" accept=".csv,.xls,.xlsx" hidden><p id="filename" class="muted"></p><div id="sheetbox" hidden><label for="sheet">Feuille</label><select id="sheet"></select></div></section>
+<p id="status" role="status" aria-live="polite"></p>
+<section id="original" class="card" hidden><div class="sectionhead"><h2>Aperçu original</h2><span id="count"></span></div><div id="source-table" class="tablewrap"></div><button id="convert">Convertir le fichier</button></section>
+<section id="result" class="card" hidden><div class="sectionhead"><h2>Fichier prêt</h2><strong id="result-count"></strong></div><div id="result-table" class="tablewrap"></div><details><summary>Vérifications effectuées</summary><ul id="checks"></ul></details><div id="issues"></div><div class="actions"><button id="export">Télécharger le CSV final</button><button id="report" class="secondary" hidden>Télécharger les anomalies</button></div></section>
+
+</main></body></html>
